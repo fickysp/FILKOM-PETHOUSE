@@ -12,9 +12,10 @@ import java.util.Scanner;
  */
 public class FilkomPethouse {
 
-    private static final Scanner input = new Scanner(System.in);
+    private static final Scanner input = new Scanner(System.in); 
+    //ini di atas biar bisa dipake langsung tanpa harus inisialisasi di tiap method
 
-    public static String[] inputUser() {
+    public static String[] inputUser() { // method untuk input data user
         String nama, alamat, no_telp, member;
         System.out.printf("%-25s= ", "Masukan Nama");
         nama = input.nextLine();
@@ -34,7 +35,7 @@ public class FilkomPethouse {
         return new String[]{nama, alamat, no_telp, member};
     }
 
-    static void tampilUser(String[] data) {
+    static void tampilUser(String[] data) { //method untuk menampilkan data user
 
         String nama = data[0];
         String alamat = data[1];
@@ -49,9 +50,10 @@ public class FilkomPethouse {
     }
 
     public static void main(String[] args) {
-        String[] dataUser = inputUser();//perintah untuk input data
-        tampilUser(dataUser); // menampilkan data user dengan @param dataUser
+        String[] dataUser = inputUser(); //perintah untuk input data
+        tampilUser(dataUser); //menampilkan data user dengan @param dataUser
     }
 }
+
 
 
