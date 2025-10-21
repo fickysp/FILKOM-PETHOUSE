@@ -49,8 +49,9 @@ public class FilkomPethouse {
     }
 
     public static void main(String[] args) {
-        String[] dataUser = inputUser();
-        tampilUser(dataUser);
+        String[] dataUser = inputUser();//perintah untuk input data
+        tampilUser(dataUser); // menampilkan data user dengan @param dataUser
     }
 }
+
 
